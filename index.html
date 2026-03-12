@@ -333,6 +333,30 @@
     width: 100%;
   }
 
+  .author-footer {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 20px 0 0;
+    border-top: 1px solid var(--border);
+    margin-top: 8px;
+  }
+  .author-footer a {
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    color: var(--text-muted);
+    text-decoration: none;
+    transition: color 0.25s;
+  }
+  .author-footer a:hover { color: var(--gold); }
+  .author-dot {
+    width: 3px; height: 3px;
+    border-radius: 50%;
+    background: var(--border);
+  }
+
   .btn-restart {
     background: transparent;
     border: 1px solid rgba(201,169,110,0.4);
@@ -372,7 +396,7 @@
   <div class="screen active" id="screen-intro">
     <div class="intro-icon">◈</div>
     <h1 class="intro-title">Ваш тип<br>самоценности</h1>
-    <p class="intro-sub">Психологическая мини-игра</p>
+    <p class="intro-sub">Психологический мини-тест</p>
     <div class="divider"><span>✦</span></div>
     <p class="intro-desc">
       8 жизненных ситуаций — и вы узнаете, как на самом деле выстроена ваша самоценность.<br><br>
@@ -423,6 +447,12 @@
     <div class="affirmation" id="result-affirmation"></div>
 
     <button class="btn-restart" onclick="restartGame()">↺ &nbsp;Пройти снова</button>
+
+    <div class="author-footer">
+      <a href="https://t.me/vasileva_galina_psy" target="_blank">Васильева Галина</a>
+      <div class="author-dot"></div>
+      <a href="https://vasilevagalina.ru" target="_blank">vasilevagalina.ru</a>
+    </div>
   </div>
 
 </div>
